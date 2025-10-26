@@ -1,0 +1,164 @@
+/* ---------- Color Palette ----------
+Detritus Green: #00231C
+Dark Green: #014038
+Soft Green: #96BAA0
+Light Blue-Green: #BDD4DA
+Golden Accent: #F0C06D
+Off-White: #F7F7F7
+------------------------------------ */
+
+/* ---------- Global Styles ---------- */
+body {
+  margin: 0;
+  background-color: #f7f7f7;
+  color: #00231c; /* Detritus Green */
+  font-family: Arial, sans-serif;
+}
+
+/* ---------- Header Section ---------- */
+header {
+  background-color: #014038;
+  color: #f7f7f7;
+  text-align: center;
+  padding: 2em 1em;
+}
+
+header h1 {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 25px; /* Title */
+  margin: 0.2em 0;
+}
+
+header p {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 15px; /* Subtitle */
+  margin: 0;
+}
+
+nav {
+  margin-top: 1em;
+}
+
+nav a {
+  color: #f0c06d;
+  text-decoration: none;
+  margin: 0 1em;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #bdd4da;
+  text-decoration: underline;
+}
+
+/* ---------- Section Headings ---------- */
+h2 {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 30px; /* Title Large */
+  color: #014038;
+  text-align: center;
+  margin-top: 1.5em;
+}
+
+h3 {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 20px; /* Body Large */
+  color: #014038;
+}
+
+/* ---------- General Body Text ---------- */
+p {
+  font-family: Arial, sans-serif;
+  font-size: 16px; /* Body */
+  line-height: 1.5em;
+}
+
+strong {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 16px; /* Body Strong */
+}
+
+em,
+caption,
+small {
+  font-family: Calibri, sans-serif;
+  font-size: 11px; /* Captions */
+  color: #00231c;
+}
+
+/* ---------- Layout ---------- */
+.section {
+  padding: 2em;
+  background-color: #f7f7f7;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ---------- Highlights, Categories, Perks ---------- */
+.highlights,
+.categories,
+.perks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  justify-content: center;
+  margin-top: 1.5em;
+}
+
+.highlight,
+.category,
+.perk {
+  background-color: #bdd4da;
+  border: 2px solid #96baa0;
+  border-radius: 8px;
+  padding: 1em;
+  width: 300px;
+  text-align: center;
+}
+
+.highlight img,
+.category img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ---------- Promo Section ---------- */
+.promo {
+  background-color: #f0c06d;
+  color: #00231c;
+  text-align: center;
+  padding: 2em 1em;
+  border-top: 5px solid #014038;
+  border-bottom: 5px solid #014038;
+}
+
+.promo h2 {
+  color: #00231c;
+}
+
+/* ---------- Footer (Optional if added later) ---------- */
+footer {
+  background-color: #014038;
+  color: #f7f7f7;
+  text-align: center;
+  padding: 1em;
+  font-family: Calibri, sans-serif;
+  font-size: 11px;
+}
+
+/* ---------- Optional Display Text ---------- */
+.display-text {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 40px; /* Display */
+  color: #014038;
+  text-align: center;
+}

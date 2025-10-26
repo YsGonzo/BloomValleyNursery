@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!--
+      Need a visual blank slate?
+      Remove all code in `styles.css`!
+    -->
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Bloom Valley Nursery</h1>
+      <p>Rooted in nature, growing with our community.</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Who We Are</h2>
+        <p>
+          Bloom Valley Nursery is a local, family-owned plant nursery dedicated
+          to helping our community grow greener and more vibrant gardens. We
+          specialize in offering a diverse selection of high-quality plants,
+          trees, shrubs, and gardening supplies.
+        </p>
+        <p>
+          Our passion for horticulture and sustainability drives everything we
+          do. From nurturing locally grown plants to hosting community
+          workshops, we aim to inspire creativity and care for the environment.
+          Whether you’re an experienced gardener or just starting your first
+          project, our knowledgeable staff is here to guide you every step of
+          the way.
+        </p>
+      </section>
+
+      <section>
+        <h2>Our Mission</h2>
+        <p>
+          At Bloom Valley Nursery, our mission is to bring people closer to
+          nature while promoting sustainable gardening practices. We believe
+          that every home can become a small sanctuary of growth, beauty, and
+          life — and we’re here to help make that possible.
+        </p>
+      </section>
+
+      <section>
+        <h2>Business Hours</h2>
+        <p><strong>Monday – Friday:</strong> 8:00 AM – 6:00 PM</p>
+        <p><strong>Saturday:</strong> 9:00 AM – 5:00 PM</p>
+        <p><strong>Sunday:</strong> Closed</p>
+      </section>
+
+      <section>
+        <h2>We’d Love Your Feedback!</h2>
+        <p>
+          Please share your thoughts, suggestions, or custom order requests
+          below. Your input helps us grow and serve you better.
+        </p>
+
+        <form action="#" method="post">
+          <label for="name">Full Name:</label><br />
+          <input type="text" id="name" name="name" required /><br /><br />
+
+          <label for="email">Email Address:</label><br />
+          <input type="email" id="email" name="email" required /><br /><br />
+
+          <label for="subject">Subject:</label><br />
+          <input type="text" id="subject" name="subject" /><br /><br />
+
+          <label for="message">Feedback / Custom Order Details:</label><br />
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            cols="50"
+            placeholder="Type your message here..."
+            required
+          ></textarea
+          ><br /><br />
+
+          <label for="order-type">Order Type (optional):</label><br />
+          <select id="order-type" name="order-type">
+            <option value="">Select an option</option>
+            <option value="custom-plant-arrangement">
+              Custom Plant Arrangement
+            </option>
+            <option value="tree-order">Tree Order</option>
+            <option value="garden-supplies">Garden Supplies</option>
+            <option value="general-feedback">General Feedback</option></select
+          ><br /><br />
+
+          <button type="submit">Submit</button>
+          <button type="reset">Clear Form</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
